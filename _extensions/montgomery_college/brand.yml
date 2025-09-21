@@ -1,0 +1,160 @@
+meta:
+  name:
+    short: Montgomery College
+    full: Montgomery College
+  link:
+    home: https://www.montgomerycollege.edu
+
+logo:
+  # Note: Logo files should be downloaded from Montgomery College's brand resources
+  # and placed in the same directory as this _brand.yml file
+  images:
+    # Primary horizontal logo (2-color version preferred)
+    horizontal: logos/mc-horizontal-logo.png # Download from MC brand resources
+    horizontal-reversed: logos/mc-horizontal-logo-reversed.png 
+    # Stacked version for vertical/square layouts
+    stacked: logos/mc-stacked-logo.png
+    stacked-reversed: logos/mc-stacked-logo-reversed.png
+    # MC Monogram for social media and limited spaces
+    monogram: logos/mc-monogram.png
+    monogram-reversed: logos/mc-monogram-reversed.png
+  small: monogram # Icon-sized logo
+  medium: 
+    light: horizontal # For use on light backgrounds
+    dark: horizontal-reversed # For use on dark backgrounds
+  large: horizontal # For hero sections
+
+color:
+  palette:
+    # Core Brand Colors
+    mc-purple: "#51237F" # PANTONE 2617 - Primary brand color
+    mc-blue: "#0095C8" # PANTONE 639 - Secondary brand color
+    
+    # Primary Accent Colors
+    aspire-gold: "#FBA93E" # PANTONE 7549
+    welcome-orange: "#F15922" # PANTONE 165
+    
+    # Secondary Accent Colors  
+    edge-green: "#00AC9B" # PANTONE 3275
+    reflection-blue: "#51C9E7" # PANTONE 305
+    future-fuchsia: "#B82A91" # PANTONE 247
+    momentum-red: "#F92329" # PANTONE 032
+    
+    # Neutrals
+    white: "#FFFFFF"
+    black: "#000000"
+    
+  # Semantic color assignments based on brand guidelines
+  foreground: 
+    light: "#000000" # Main text color
+    dark: "#FFFFFF" # Main text color for dark mode
+  background: 
+    light: "#FFFFFF" # Main background color
+    dark: "#1a1a1a" # Dark mode background
+  primary: 
+    light: "#51237F" # MC Purple - main accent for links, buttons
+    dark: "#0095C8" # MC Blue - preferred for dark mode for better contrast
+  secondary: 
+    light: "#0095C8" # MC Blue - secondary accent
+    dark: "#51237F" # MC Purple - secondary accent in dark mode
+  success: "#00AC9B" # Edge Green - for positive actions
+  info: "#51C9E7" # Reflection Blue - for informational content
+  warning: "#FBA93E" # Aspire Gold - for warnings
+  danger: "#F92329" # Momentum Red - for errors
+  light: "#FFFFFF" # Bright color for contrast on dark elements
+  dark: "#51237F" # MC Purple for contrast on light elements
+
+typography:
+  fonts:
+    # System font replacement for Avenir Next as recommended by brand guidelines
+    - family: Arial
+      source: system
+    
+    # Secondary brand font
+    - family: Besley
+      source: google
+      weight: [400, 500, 600, 700, 800, 900]
+      style: [normal, italic]
+    
+    # System font replacement for Besley
+    - family: Georgia
+      source: system
+
+  # Typography hierarchy based on brand guidelines
+  base:
+    family: Arial # System replacement for Avenir Next as per brand guidelines
+    weight: 400
+    size: 16px
+    line-height: 1.5
+
+  headings:
+    family: Arial # System replacement for Avenir Next
+    weight: 700 # Bold weight for headlines (system equivalent to Heavy)
+    style: normal
+    line-height: 1.2
+    color: mc-purple
+
+  monospace:
+    family: Courier New # System monospace font
+    weight: 400
+    size: 0.9em
+
+  monospace-inline:
+    color: mc-blue
+    background-color: "#F8F9FA"
+
+  monospace-block:
+    color: foreground
+    background-color: background
+    line-height: 1.4
+
+  link:
+    weight: 600
+    color: mc-purple
+    decoration: underline
+
+# Additional context-specific settings - use sparingly as noted in brand guidelines
+defaults:
+  # Brand descriptor and tagline for reference
+  tagline: "Exceptional Education. Extraordinary Outcomes."
+  
+  # Brand personality traits for reference
+  brand_personality:
+    - inclusive # Warm, welcoming, committed to belonging
+    - aspirational # Forward-looking, inspiring, helping reach potential  
+    - adaptive # Responsive, flexible, continuously evolving
+    
+  # Core brand drivers for messaging
+  brand_drivers:
+    - academic_excellence_workforce_readiness
+    - flexibility_accessibility  
+    - inclusivity_community
+
+# Dark mode implementation guidance:
+# Since brand.yml doesn't natively support theme variants, implement dark mode
+# by creating separate color schemes in your application code:
+#
+# Dark Mode Colors (for manual implementation):
+# - foreground: "#FFFFFF" (white text)
+# - background: "#1a1a1a" (dark background)  
+# - primary: "#0095C8" (MC Blue for better contrast)
+# - secondary: "#51237F" (MC Purple as secondary)
+# - surface: "#2d2d2d" (elevated elements)
+# - surface-variant: "#404040" (secondary surfaces)
+# - outline: "#666666" (borders)
+#
+# Recommended approach: Use CSS custom properties or your framework's
+# theming system to switch between light/dark variants while maintaining
+# the brand color relationships defined above.
+
+# Instructions for implementation:
+# 1. Download logo files from Montgomery College's official brand resources
+# 2. Use Arial as system replacement for Avenir Next per brand guidelines  
+# 3. Use Georgia as system replacement for Besley when needed
+# 4. For dark mode, implement separately using the color guidance above
+# 5. In dark mode, prefer MC Blue (#0095C8) over MC Purple for primary actions
+# 6. Ensure all color combinations maintain WCAG accessibility standards
+# 7. Test both light and dark modes for proper contrast ratios
+# 8. Use MC Purple and MC Blue as primary colors, accent colors sparingly
+# 9. Follow typography hierarchy with Arial Bold for headlines
+# 10. Refer to full brand guidelines for complete usage rules and examples
